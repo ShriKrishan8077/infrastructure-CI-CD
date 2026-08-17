@@ -1,0 +1,14 @@
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+*.tfvars
+*.tfvars.json
+.env
+
+cdk/cdk.out/
+cdk/.venv/
+cdk/__pycache__/
+
+.vscode/
+.idea/
+*.log
